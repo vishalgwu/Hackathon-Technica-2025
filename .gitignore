@@ -4,3 +4,6 @@ __pycache__/
 .env
 data/raw_pdfs/
 data/structured/
+.idea/
+.DS_Store
+data/vectorstore/
